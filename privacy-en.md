@@ -1,14 +1,14 @@
-# YiChenFanYi Privacy Policy
+# Yee Chen Translate Privacy Policy
 
 Effective date: 2026.12.01
 Developer: Yi Chen
 Contact email: lumincb@163.com
 
-This policy applies to YiChenFanYi for iPhone and iPad.
+This policy applies to Yee Chen Translation for iPhone and iPad.
 
 ## Recording and on-device transcription
 
-When you start a meeting recording, YiChenFanYi uses the microphone to capture audio, generate captions, and save the recording. Recording can continue when you switch apps or lock your device. You can return to the app to stop recording.
+When you start a meeting recording, Yee Chen Translation uses the microphone to capture audio, generate captions, and save the recording. Recording can continue when you switch apps or lock your device. You can return to the app to stop recording.
 
 When you use the built-in speech recognition feature, speech is processed on your device. If you enable speaker identification, the app analyzes audio on your device and assigns numbers to speakers as they take turns. The meeting record stores speaker numbers and any names you enter. Meeting recordings, transcripts, and generated notes are stored locally by the app.
 
@@ -26,7 +26,7 @@ Translation and meeting-note requests send text. Where an API key is required, t
 
 You can export MP3 recordings or Markdown meeting records, save them to Files, or share them with other apps. Deleting a meeting record in the app also deletes its associated local recording. You can delete exported copies separately from the locations where you saved them. To request access to or deletion of data already sent to a third-party service, follow that provider’s process.
 
-You can manage YiChenFanYi’s microphone and speech recognition permissions in your device settings.
+You can manage Yee Chen Translation’s microphone and speech recognition permissions in your device settings.
 
 ## Contact us
 
